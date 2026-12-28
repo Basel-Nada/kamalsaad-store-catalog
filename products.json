@@ -2161,21 +2161,21 @@
   },
   {
     "id": 241,
-    "title": "قلم جيل ام&جى كريستال سن ابرة 0.5 مم رقم.AGPA7172 - ازرق",
-    "category": "اقلام جيل",
-    "price": 11.0,
-    "price_formatted": "11.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17231353513898.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D9%8A%D9%84-%D8%A7%D9%85-%D8%AC%D9%89-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84-%D8%B3%D9%86-%D8%A7%D8%A8%D8%B1%D8%A9-0-5-%D9%85%D9%85-%D8%B1%D9%82%D9%85-AGPA7172---%D8%A7%D8%B2%D8%B1%D9%82"
-  },
-  {
-    "id": 242,
     "title": "قلم جيل ام&جى اكسبرت جيل 1.0 مم رقم.AGP13672 - اسود",
     "category": "اقلام جيل",
     "price": 19.0,
     "price_formatted": "19.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17231349572419.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D9%8A%D9%84-%D8%A7%D9%85-%D8%AC%D9%89-%D8%A7%D9%83%D8%B3%D8%A8%D8%B1%D8%AA-%D8%AC%D9%8A%D9%84-1-0-%D9%85%D9%85-%D8%B1%D9%82%D9%85-AGP13672---%D8%A7%D8%B3%D9%88%D8%AF"
+  },
+  {
+    "id": 242,
+    "title": "قلم جيل ام&جى كريستال سن ابرة 0.5 مم رقم.AGPA7172 - ازرق",
+    "category": "اقلام جيل",
+    "price": 11.0,
+    "price_formatted": "11.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17231353513898.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D9%8A%D9%84-%D8%A7%D9%85-%D8%AC%D9%89-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84-%D8%B3%D9%86-%D8%A7%D8%A8%D8%B1%D8%A9-0-5-%D9%85%D9%85-%D8%B1%D9%82%D9%85-AGPA7172---%D8%A7%D8%B2%D8%B1%D9%82"
   },
   {
     "id": 243,
@@ -2935,6 +2935,15 @@
   },
   {
     "id": 327,
+    "title": "طقم الوان اكريليك 12 ملل كيب سمايلينج رقم.7500-24 عالى الجودة - 24 لون",
+    "category": "الوان",
+    "price": 204.0,
+    "price_formatted": "204.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17260596491880.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%83%D8%B1%D9%8A%D9%84%D9%8A%D9%83-12-%D9%85%D9%84%D9%84-%D9%83%D9%8A%D8%A8-%D8%B3%D9%85%D8%A7%D9%8A%D9%84%D9%8A%D9%86%D8%AC-%D8%B1%D9%82%D9%85-7500-24-%D8%B9%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---24-%D9%84%D9%88%D9%86"
+  },
+  {
+    "id": 328,
     "title": "طقم الوان جواش حرارية بوستر بريمو رقم.4421T5C عالية الجودة - 5 لون",
     "category": "الوان",
     "price": 56.0,
@@ -2943,7 +2952,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D8%B4-%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D9%88%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D9%8A%D9%85%D9%88-%D8%B1%D9%82%D9%85-4421T5C-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---5-%D9%84%D9%88%D9%86"
   },
   {
-    "id": 328,
+    "id": 329,
     "title": "طقم الوان قماش تاى داى كيت رقم.MY280 على كارت - 1 لون - بنفسجى",
     "category": "الوان",
     "price": 36.0,
@@ -2952,22 +2961,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D9%82%D9%85%D8%A7%D8%B4-%D8%AA%D8%A7%D9%89-%D8%AF%D8%A7%D9%89-%D9%83%D9%8A%D8%AA-%D8%B1%D9%82%D9%85-MY280-%D8%B9%D9%84%D9%89-%D9%83%D8%A7%D8%B1%D8%AA---1-%D9%84%D9%88%D9%86---%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%89"
   },
   {
-    "id": 329,
+    "id": 330,
     "title": "طقم الوان اويل باستل فابر كاستل عالية الجودة رقم.127024 - 24 لون",
     "category": "الوان",
     "price": 313.0,
     "price_formatted": "313.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17444613179485.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%88%D9%8A%D9%84-%D8%A8%D8%A7%D8%B3%D8%AA%D9%84-%D9%81%D8%A7%D8%A8%D8%B1-%D9%83%D8%A7%D8%B3%D8%AA%D9%84-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D8%B1%D9%82%D9%85-127024---24-%D9%84%D9%88%D9%86"
-  },
-  {
-    "id": 330,
-    "title": "طقم الوان اكريليك 12 ملل كيب سمايلينج رقم.7500-24 عالى الجودة - 24 لون",
-    "category": "الوان",
-    "price": 204.0,
-    "price_formatted": "204.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17260596491880.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%83%D8%B1%D9%8A%D9%84%D9%8A%D9%83-12-%D9%85%D9%84%D9%84-%D9%83%D9%8A%D8%A8-%D8%B3%D9%85%D8%A7%D9%8A%D9%84%D9%8A%D9%86%D8%AC-%D8%B1%D9%82%D9%85-7500-24-%D8%B9%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---24-%D9%84%D9%88%D9%86"
   },
   {
     "id": 331,
@@ -3367,6 +3367,15 @@
   },
   {
     "id": 375,
+    "title": "الوان بوستر برطمان دونج - ايه عالية الجودة 30 ملل - اخضر",
+    "category": "الوان",
+    "price": 67.5,
+    "price_formatted": "67.50 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17259768512476.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A8%D9%88%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D8%B7%D9%85%D8%A7%D9%86-%D8%AF%D9%88%D9%86%D8%AC---%D8%A7%D9%8A%D9%87-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-30-%D9%85%D9%84%D9%84---%D8%A7%D8%AE%D8%B6%D8%B1"
+  },
+  {
+    "id": 376,
     "title": "طقم الوان اكريليك ام&جى رقم.APLN6594 عالية الجودة - 12 لون",
     "category": "الوان",
     "price": 155.0,
@@ -3375,22 +3384,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%83%D8%B1%D9%8A%D9%84%D9%8A%D9%83-%D8%A7%D9%85-%D8%AC%D9%89-%D8%B1%D9%82%D9%85-APLN6594-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---12-%D9%84%D9%88%D9%86"
   },
   {
-    "id": 376,
+    "id": 377,
     "title": "طقم الوان باستل ماريز ماستر باستل فائقة الجودة - 12 لون",
     "category": "الوان",
     "price": 112.0,
     "price_formatted": "112.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17261543674245.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%84-%D9%85%D8%A7%D8%B1%D9%8A%D8%B2-%D9%85%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B3%D8%AA%D9%84-%D9%81%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---12-%D9%84%D9%88%D9%86"
-  },
-  {
-    "id": 377,
-    "title": "الوان بوستر برطمان دونج - ايه عالية الجودة 30 ملل - اخضر",
-    "category": "الوان",
-    "price": 67.5,
-    "price_formatted": "67.50 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17259768512476.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A8%D9%88%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D8%B7%D9%85%D8%A7%D9%86-%D8%AF%D9%88%D9%86%D8%AC---%D8%A7%D9%8A%D9%87-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-30-%D9%85%D9%84%D9%84---%D8%A7%D8%AE%D8%B6%D8%B1"
   },
   {
     "id": 378,
@@ -3592,6 +3592,15 @@
   },
   {
     "id": 400,
+    "title": "طقم الوان مائية فائقة الجودة فان جوخ جيب رقم.20808632 - 15 لون",
+    "category": "الوان",
+    "price": 949.0,
+    "price_formatted": "949.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17264154873074.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D9%81%D8%A7%D9%86-%D8%AC%D9%88%D8%AE-%D8%AC%D9%8A%D8%A8-%D8%B1%D9%82%D9%85-20808632---15-%D9%84%D9%88%D9%86"
+  },
+  {
+    "id": 401,
     "title": "بالتة الوان مائية اكوريل مع فرشاة فائقة الجودة كاريوكا رقم.42401 - 24 لون",
     "category": "الوان",
     "price": 114.0,
@@ -3600,7 +3609,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A8%D8%A7%D9%84%D8%AA%D8%A9-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%83%D9%88%D8%B1%D9%8A%D9%84-%D9%85%D8%B9-%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D9%81%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D9%83%D8%A7%D8%B1%D9%8A%D9%88%D9%83%D8%A7-%D8%B1%D9%82%D9%85-42401---24-%D9%84%D9%88%D9%86"
   },
   {
-    "id": 401,
+    "id": 402,
     "title": "طقم الوان زيت ارت رينجرز 12 ملل رقم.EO0612C عالية الجودة - 6 لون",
     "category": "الوان",
     "price": 80.0,
@@ -3609,7 +3618,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%B2%D9%8A%D8%AA-%D8%A7%D8%B1%D8%AA-%D8%B1%D9%8A%D9%86%D8%AC%D8%B1%D8%B2-12-%D9%85%D9%84%D9%84-%D8%B1%D9%82%D9%85-EO0612C-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---6-%D9%84%D9%88%D9%86"
   },
   {
-    "id": 402,
+    "id": 403,
     "title": "طقم الوان زيت ارت رينجرز 12 ملل رقم.EO2412C-4 عالية الجودة - 24 لون",
     "category": "الوان",
     "price": 291.0,
@@ -3618,22 +3627,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%B2%D9%8A%D8%AA-%D8%A7%D8%B1%D8%AA-%D8%B1%D9%8A%D9%86%D8%AC%D8%B1%D8%B2-12-%D9%85%D9%84%D9%84-%D8%B1%D9%82%D9%85-EO2412C-4-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---24-%D9%84%D9%88%D9%86"
   },
   {
-    "id": 403,
+    "id": 404,
     "title": "طقم الوان زيت باستل دونج ايه حجم كبير عالية الجودة - 24 لون",
     "category": "الوان",
     "price": 160.0,
     "price_formatted": "160.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17264153327029.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%B2%D9%8A%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D9%84-%D8%AF%D9%88%D9%86%D8%AC-%D8%A7%D9%8A%D9%87-%D8%AD%D8%AC%D9%85-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---24-%D9%84%D9%88%D9%86"
-  },
-  {
-    "id": 404,
-    "title": "طقم الوان مائية فائقة الجودة فان جوخ جيب رقم.20808632 - 15 لون",
-    "category": "الوان",
-    "price": 949.0,
-    "price_formatted": "949.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17264154873074.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D9%81%D8%A7%D9%86-%D8%AC%D9%88%D8%AE-%D8%AC%D9%8A%D8%A8-%D8%B1%D9%82%D9%85-20808632---15-%D9%84%D9%88%D9%86"
   },
   {
     "id": 405,
@@ -4087,21 +4087,21 @@
   },
   {
     "id": 455,
-    "title": "طقم فرش مدورة خشنة عالية الجودة - 12 فرشة",
-    "category": "فرش مختلفة",
-    "price": 80.0,
-    "price_formatted": "80.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17272608385642.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D9%81%D8%B1%D8%B4-%D9%85%D8%AF%D9%88%D8%B1%D8%A9-%D8%AE%D8%B4%D9%86%D8%A9-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---12-%D9%81%D8%B1%D8%B4%D8%A9"
-  },
-  {
-    "id": 456,
     "title": "فرشاة رسم مفرد عريضة ماريز رقم.1754 - 5 سم",
     "category": "فرش مختلفة",
     "price": 47.5,
     "price_formatted": "47.50 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17266784389488.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D8%B1%D8%B3%D9%85-%D9%85%D9%81%D8%B1%D8%AF-%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D9%85%D8%A7%D8%B1%D9%8A%D8%B2-%D8%B1%D9%82%D9%85-1754---5-%D8%B3%D9%85"
+  },
+  {
+    "id": 456,
+    "title": "طقم فرش مدورة خشنة عالية الجودة - 12 فرشة",
+    "category": "فرش مختلفة",
+    "price": 80.0,
+    "price_formatted": "80.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17272608385642.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B7%D9%82%D9%85-%D9%81%D8%B1%D8%B4-%D9%85%D8%AF%D9%88%D8%B1%D8%A9-%D8%AE%D8%B4%D9%86%D8%A9-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9---12-%D9%81%D8%B1%D8%B4%D8%A9"
   },
   {
     "id": 457,
@@ -17686,6 +17686,15 @@
   },
   {
     "id": 1966,
+    "title": "اجندة السنة الجديدة 2027 صغيرة رقم.26 - نبيتى",
+    "category": "اجندة 2027",
+    "price": 45.0,
+    "price_formatted": "45.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17936281015509.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D8%B1%D9%82%D9%85-26---%D9%86%D8%A8%D9%8A%D8%AA%D9%89"
+  },
+  {
+    "id": 1967,
     "title": "اجندة السنة الجديدة 2027 رقم.03 - اسود",
     "category": "اجندة 2027",
     "price": 66.0,
@@ -17694,7 +17703,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-03---%D8%A7%D8%B3%D9%88%D8%AF"
   },
   {
-    "id": 1967,
+    "id": 1968,
     "title": "اجندة السنة الجديدة 2027 رقم.82 - رمادى",
     "category": "اجندة 2027",
     "price": 65.0,
@@ -17703,7 +17712,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-82---%D8%B1%D9%85%D8%A7%D8%AF%D9%89"
   },
   {
-    "id": 1968,
+    "id": 1969,
     "title": "اجندة السنة الجديدة 2027 رقم.47 - ازرق",
     "category": "اجندة 2027",
     "price": 61.0,
@@ -17712,7 +17721,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-47---%D8%A7%D8%B2%D8%B1%D9%82"
   },
   {
-    "id": 1969,
+    "id": 1970,
     "title": "اجندة السنة الجديدة 2027 رقم.24 - نبيتى",
     "category": "اجندة 2027",
     "price": 55.0,
@@ -17721,7 +17730,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-24---%D9%86%D8%A8%D9%8A%D8%AA%D9%89"
   },
   {
-    "id": 1970,
+    "id": 1971,
     "title": "اجندة السنة الجديدة 2027 رقم.52 - احمر",
     "category": "اجندة 2027",
     "price": 67.0,
@@ -17730,7 +17739,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-52---%D8%A7%D8%AD%D9%85%D8%B1"
   },
   {
-    "id": 1971,
+    "id": 1972,
     "title": "اجندة السنة الجديدة 2027 رقم.38 - بنى",
     "category": "اجندة 2027",
     "price": 65.0,
@@ -17739,22 +17748,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-38---%D8%A8%D9%86%D9%89"
   },
   {
-    "id": 1972,
+    "id": 1973,
     "title": "اجندة السنة الجديدة 2027 رقم.87 - اخضر",
     "category": "اجندة 2027",
     "price": 56.0,
     "price_formatted": "56.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17936277439415.png",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-87---%D8%A7%D8%AE%D8%B6%D8%B1"
-  },
-  {
-    "id": 1973,
-    "title": "اجندة السنة الجديدة 2027 صغيرة رقم.26 - نبيتى",
-    "category": "اجندة 2027",
-    "price": 45.0,
-    "price_formatted": "45.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17936281015509.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D8%B1%D9%82%D9%85-26---%D9%86%D8%A8%D9%8A%D8%AA%D9%89"
   },
   {
     "id": 1974,
