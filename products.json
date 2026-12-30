@@ -1936,12 +1936,12 @@
   },
   {
     "id": 216,
-    "title": "قلم جاف بريما فورما سن عريض 1.0 مم - 24 قلم - اسود",
+    "title": "قلم جاف بريما فورما سن عريض 1.0 مم - 24 قلم - احمر",
     "category": "اقلام جاف",
     "price": 68.5,
     "price_formatted": "68.50 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17228866184573.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D8%A7%D9%81-%D8%A8%D8%B1%D9%8A%D9%85%D8%A7-%D9%81%D9%88%D8%B1%D9%85%D8%A7-%D8%B3%D9%86-%D8%B9%D8%B1%D9%8A%D8%B6-1-0-%D9%85%D9%85---24-%D9%82%D9%84%D9%85---%D8%A7%D8%B3%D9%88%D8%AF"
+    "image": "https://e-commerce.kamalsaad.com/productItems/17228865587281.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D8%A7%D9%81-%D8%A8%D8%B1%D9%8A%D9%85%D8%A7-%D9%81%D9%88%D8%B1%D9%85%D8%A7-%D8%B3%D9%86-%D8%B9%D8%B1%D9%8A%D8%B6-1-0-%D9%85%D9%85---24-%D9%82%D9%84%D9%85---%D8%A7%D8%AD%D9%85%D8%B1"
   },
   {
     "id": 217,
@@ -2163,8 +2163,8 @@
     "id": 241,
     "title": "قلم جيل ام&جى اكسبرت جيل 1.0 مم رقم.AGP13672 - اسود",
     "category": "اقلام جيل",
-    "price": 19.0,
-    "price_formatted": "19.00 ج.م",
+    "price": 21.0,
+    "price_formatted": "21.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17231349572419.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D9%82%D9%84%D9%85-%D8%AC%D9%8A%D9%84-%D8%A7%D9%85-%D8%AC%D9%89-%D8%A7%D9%83%D8%B3%D8%A8%D8%B1%D8%AA-%D8%AC%D9%8A%D9%84-1-0-%D9%85%D9%85-%D8%B1%D9%82%D9%85-AGP13672---%D8%A7%D8%B3%D9%88%D8%AF"
   },
@@ -9579,8 +9579,8 @@
     "id": 1065,
     "title": "الوان خشب بريما - 12 لون طويل",
     "category": "الوان خشب",
-    "price": 16.0,
-    "price_formatted": "16.00 ج.م",
+    "price": 14.0,
+    "price_formatted": "14.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17225234419949.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-%D8%A8%D8%B1%D9%8A%D9%85%D8%A7---12-%D9%84%D9%88%D9%86-%D8%B7%D9%88%D9%8A%D9%84"
   },
@@ -9613,21 +9613,21 @@
   },
   {
     "id": 1069,
-    "title": "الوان خشب K-MAX 12 لون رقم.20252-12 - ازرق",
-    "category": "الوان خشب",
-    "price": 55.0,
-    "price_formatted": "55.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17582892501757.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-MAX-12-%D9%84%D9%88%D9%86-%D8%B1%D9%82%D9%85-20252-12---%D8%A7%D8%B2%D8%B1%D9%82"
-  },
-  {
-    "id": 1070,
     "title": "الوان خشب K-Max رقم.20253-12 - 12 لون",
     "category": "الوان خشب",
     "price": 52.0,
     "price_formatted": "52.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17678070755489.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-Max-%D8%B1%D9%82%D9%85-20253-12---12-%D9%84%D9%88%D9%86"
+  },
+  {
+    "id": 1070,
+    "title": "الوان خشب K-MAX 12 لون رقم.20252-12 - ازرق",
+    "category": "الوان خشب",
+    "price": 55.0,
+    "price_formatted": "55.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17582892501757.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-MAX-12-%D9%84%D9%88%D9%86-%D8%B1%D9%82%D9%85-20252-12---%D8%A7%D8%B2%D8%B1%D9%82"
   },
   {
     "id": 1071,
@@ -9651,8 +9651,8 @@
     "id": 1073,
     "title": "الوان خشب K-MAX 24 لون رقم.20252-24 - برتقالى",
     "category": "الوان خشب",
-    "price": 103.5,
-    "price_formatted": "103.50 ج.م",
+    "price": 90.0,
+    "price_formatted": "90.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17582912395231.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-MAX-24-%D9%84%D9%88%D9%86-%D8%B1%D9%82%D9%85-20252-24---%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%89"
   },
@@ -9669,8 +9669,8 @@
     "id": 1075,
     "title": "الوان خشب K-MAX رقم.KMS20253-24 - 24 لون",
     "category": "الوان خشب",
-    "price": 104.0,
-    "price_formatted": "104.00 ج.م",
+    "price": 90.0,
+    "price_formatted": "90.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17678071337414.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-MAX-%D8%B1%D9%82%D9%85-KMS20253-24---24-%D9%84%D9%88%D9%86"
   },
@@ -9804,8 +9804,8 @@
     "id": 1090,
     "title": "الوان خشب K-MAX عالية الجودة مع براية مدمجة رقم.7120 - 12 لون",
     "category": "الوان خشب",
-    "price": 58.5,
-    "price_formatted": "58.50 ج.م",
+    "price": 55.0,
+    "price_formatted": "55.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17392841129185.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%AE%D8%B4%D8%A8-K-MAX-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A8%D8%B1%D8%A7%D9%8A%D8%A9-%D9%85%D8%AF%D9%85%D8%AC%D8%A9-%D8%B1%D9%82%D9%85.7120---12-%D9%84%D9%88%D9%86"
   },
@@ -10531,6 +10531,15 @@
   },
   {
     "id": 1171,
+    "title": "دباسة معدنية K-MAX بسعة 50 ورقة  رقم.9130",
+    "category": "دباسات وخرامات",
+    "price": 200.0,
+    "price_formatted": "200.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17600251207801.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D8%AF%D8%A8%D8%A7%D8%B3%D8%A9-%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-K-MAX-%D8%A8%D8%B3%D8%B9%D8%A9-50-%D9%88%D8%B1%D9%82%D8%A9--%D8%B1%D9%82%D9%85.9130"
+  },
+  {
+    "id": 1172,
     "title": "دباسة بلاستيكة Hyunday 3A بسعة 20 ورقة رقم.910",
     "category": "دباسات وخرامات",
     "price": 58.0,
@@ -10539,7 +10548,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%AF%D8%A8%D8%A7%D8%B3%D8%A9-%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%D8%A9-Hyunday-3A-%D8%A8%D8%B3%D8%B9%D8%A9-20-%D9%88%D8%B1%D9%82%D8%A9-%D8%B1%D9%82%D9%85-910"
   },
   {
-    "id": 1172,
+    "id": 1173,
     "title": "خرامة معدن جاجوار بثقبين عالية الجودة رقم.800",
     "category": "دباسات وخرامات",
     "price": 1394.0,
@@ -10548,7 +10557,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%AE%D8%B1%D8%A7%D9%85%D8%A9-%D9%85%D8%B9%D8%AF%D9%86-%D8%AC%D8%A7%D8%AC%D9%88%D8%A7%D8%B1-%D8%A8%D8%AB%D9%82%D8%A8%D9%8A%D9%86-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D8%B1%D9%82%D9%85-800"
   },
   {
-    "id": 1173,
+    "id": 1174,
     "title": "خرامة معدن جاجوار بثقبين عالية الجودة رقم.500",
     "category": "دباسات وخرامات",
     "price": 123.0,
@@ -10557,22 +10566,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%AE%D8%B1%D8%A7%D9%85%D8%A9-%D9%85%D8%B9%D8%AF%D9%86-%D8%AC%D8%A7%D8%AC%D9%88%D8%A7%D8%B1-%D8%A8%D8%AB%D9%82%D8%A8%D9%8A%D9%86-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D8%B1%D9%82%D9%85-500"
   },
   {
-    "id": 1174,
+    "id": 1175,
     "title": "دباسة معدنية K-MAX بسعة 20 ورقة رقم.9312G",
     "category": "دباسات وخرامات",
     "price": 98.0,
     "price_formatted": "98.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17600242773281.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%AF%D8%A8%D8%A7%D8%B3%D8%A9-%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-K-MAX-%D8%A8%D8%B3%D8%B9%D8%A9-20-%D9%88%D8%B1%D9%82%D8%A9-%D8%B1%D9%82%D9%85-9312G"
-  },
-  {
-    "id": 1175,
-    "title": "دباسة معدنية K-MAX بسعة 50 ورقة  رقم.9130",
-    "category": "دباسات وخرامات",
-    "price": 235.0,
-    "price_formatted": "235.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17600251207801.jpg",
-    "url": "https://www.kamalsaad.com/product-details/%D8%AF%D8%A8%D8%A7%D8%B3%D8%A9-%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-K-MAX-%D8%A8%D8%B3%D8%B9%D8%A9-50-%D9%88%D8%B1%D9%82%D8%A9--%D8%B1%D9%82%D9%85.9130"
   },
   {
     "id": 1176,
@@ -17668,6 +17668,15 @@
   },
   {
     "id": 1964,
+    "title": "اجندة السنة الجديدة 2027 رقم.03 - احمر",
+    "category": "اجندة 2027",
+    "price": 66.0,
+    "price_formatted": "66.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17936263087735.png",
+    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-03---%D8%A7%D8%AD%D9%85%D8%B1"
+  },
+  {
+    "id": 1965,
     "title": "اجندة السنة الجديدة 2027 رقم.16 - اخضر",
     "category": "اجندة 2027",
     "price": 48.0,
@@ -17676,7 +17685,7 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-16---%D8%A7%D8%AE%D8%B6%D8%B1-"
   },
   {
-    "id": 1965,
+    "id": 1966,
     "title": "اجندة السنة الجديدة 2027 رقم.88 - بيج",
     "category": "اجندة 2027",
     "price": 114.0,
@@ -17685,22 +17694,13 @@
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-88---%D8%A8%D9%8A%D8%AC"
   },
   {
-    "id": 1966,
+    "id": 1967,
     "title": "اجندة السنة الجديدة 2027 صغيرة رقم.26 - نبيتى",
     "category": "اجندة 2027",
     "price": 45.0,
     "price_formatted": "45.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17936281015509.jpg",
     "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D8%B1%D9%82%D9%85-26---%D9%86%D8%A8%D9%8A%D8%AA%D9%89"
-  },
-  {
-    "id": 1967,
-    "title": "اجندة السنة الجديدة 2027 رقم.03 - اسود",
-    "category": "اجندة 2027",
-    "price": 66.0,
-    "price_formatted": "66.00 ج.م",
-    "image": "https://e-commerce.kamalsaad.com/productItems/17936263503781.png",
-    "url": "https://www.kamalsaad.com/product-details/%D8%A7%D8%AC%D9%86%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-2027-%D8%B1%D9%82%D9%85-03---%D8%A7%D8%B3%D9%88%D8%AF"
   },
   {
     "id": 1968,
@@ -17962,5 +17962,104 @@
     "price_formatted": "270.00 ج.م",
     "image": "https://e-commerce.kamalsaad.com/productItems/17985548478952.JPG",
     "url": "https://www.kamalsaad.com/product-details/%D8%B3%D8%AA%D8%A7%D8%B1%D8%A9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%D9%8A%D8%A9-%D8%A8%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A%D8%A9-%D8%B1%D9%82%D9%85.C14W"
+  },
+  {
+    "id": 1997,
+    "title": "ستارة أضواء رمضان الكريستالية نجوم وهلال رقم.C29W",
+    "category": "اضاءة",
+    "price": 200.0,
+    "price_formatted": "200.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985549929068.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B3%D8%AA%D8%A7%D8%B1%D8%A9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D8%AC%D9%88%D9%85-%D9%88%D9%87%D9%84%D8%A7%D9%84-%D8%B1%D9%82%D9%85.C29W"
+  },
+  {
+    "id": 1998,
+    "title": "فرع أضواء رمضان بمصابيح إديسون الشفافة رقم.070",
+    "category": "اضاءة",
+    "price": 562.0,
+    "price_formatted": "562.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985551862577.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D9%81%D8%B1%D8%B9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A8%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD-%D8%A5%D8%AF%D9%8A%D8%B3%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D9%81%D8%A9-%D8%B1%D9%82%D9%85.070"
+  },
+  {
+    "id": 1999,
+    "title": "فرع أضواء رمضان على شكل فوانيس كلاسيكية رقم.081",
+    "category": "اضاءة",
+    "price": 800.0,
+    "price_formatted": "800.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985553368181.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D9%81%D8%B1%D8%B9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B4%D9%83%D9%84-%D9%81%D9%88%D8%A7%D9%86%D9%8A%D8%B3-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%B1%D9%82%D9%85.081"
+  },
+  {
+    "id": 2000,
+    "title": "فرع أضواء رمضان الكريستالية نجوم وهلال رقم.C1W",
+    "category": "اضاءة",
+    "price": 190.0,
+    "price_formatted": "190.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985555128159.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D9%81%D8%B1%D8%B9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D8%AC%D9%88%D9%85-%D9%88%D9%87%D9%84%D8%A7%D9%84-%D8%B1%D9%82%D9%85.C1W"
+  },
+  {
+    "id": 2001,
+    "title": "فرع أضواء رمضان الكريستالية نجوم وهلال ملون رقم.C2",
+    "category": "اضاءة",
+    "price": 190.0,
+    "price_formatted": "190.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985556798965.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D9%81%D8%B1%D8%B9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D8%AC%D9%88%D9%85-%D9%88%D9%87%D9%84%D8%A7%D9%84-%D9%85%D9%84%D9%88%D9%86-%D8%B1%D9%82%D9%85.C2"
+  },
+  {
+    "id": 2002,
+    "title": "شبكة أضواء رمضان LED ملونة 320 لمبة 3×3 متر رقم.X27",
+    "category": "اضاءة",
+    "price": 445.0,
+    "price_formatted": "445.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985560877609.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-LED-%D9%85%D9%84%D9%88%D9%86%D8%A9-320-%D9%84%D9%85%D8%A8%D8%A9-3%C3%973-%D9%85%D8%AA%D8%B1-%D8%B1%D9%82%D9%85.X27"
+  },
+  {
+    "id": 2003,
+    "title": "شبكة أضواء رمضان LED ملونة V8 - 320 لمبة 3×3 متر رقم.X29",
+    "category": "اضاءة",
+    "price": 515.0,
+    "price_formatted": "515.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985563459201.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-LED-%D9%85%D9%84%D9%88%D9%86%D8%A9-V8---320-%D9%84%D9%85%D8%A8%D8%A9-3%C3%973-%D9%85%D8%AA%D8%B1-%D8%B1%D9%82%D9%85.X29"
+  },
+  {
+    "id": 2004,
+    "title": "شبكة أضواء رمضان LED Warm V8 - 320 لمبة 3×3 متر رقم.X36W",
+    "category": "اضاءة",
+    "price": 515.0,
+    "price_formatted": "515.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985568438962.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-LED-Warm-V8---320-%D9%84%D9%85%D8%A8%D8%A9-3%C3%973-%D9%85%D8%AA%D8%B1-%D8%B1%D9%82%D9%85-X36W"
+  },
+  {
+    "id": 2005,
+    "title": "هلال ونجمة رمضان معدن مضيء بحبات اللؤلؤ رقم.C32",
+    "category": "اضاءة",
+    "price": 246.0,
+    "price_formatted": "246.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985571106104.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D9%87%D9%84%D8%A7%D9%84-%D9%88%D9%86%D8%AC%D9%85%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D9%85%D8%B9%D8%AF%D9%86-%D9%85%D8%B6%D9%8A%D8%A1-%D8%A8%D8%AD%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A4%D9%84%D8%A4-%D8%B1%D9%82%D9%85.C32"
+  },
+  {
+    "id": 2006,
+    "title": "بكرة فرع أضواء رمضان LED Warm سلك رفيع رقم.L52",
+    "category": "اضاءة",
+    "price": 410.0,
+    "price_formatted": "410.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985572821584.JPG",
+    "url": "https://www.kamalsaad.com/product-details/%D8%A8%D9%83%D8%B1%D8%A9-%D9%81%D8%B1%D8%B9-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-LED-Warm-%D8%B3%D9%84%D9%83-%D8%B1%D9%81%D9%8A%D8%B9-%D8%B1%D9%82%D9%85.L52"
+  },
+  {
+    "id": 2007,
+    "title": "كرة سحرية بروجيكتور إضاءة LED MP3 بسماعة بلوتوث رقم.S5",
+    "category": "اضاءة",
+    "price": 330.0,
+    "price_formatted": "330.00 ج.م",
+    "image": "https://e-commerce.kamalsaad.com/productItems/17985580817820.jpg",
+    "url": "https://www.kamalsaad.com/product-details/%D9%83%D8%B1%D8%A9-%D8%B3%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D9%88%D8%AC%D9%8A%D9%83%D8%AA%D9%88%D8%B1-%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-LED-MP3-%D8%A8%D8%B3%D9%85%D8%A7%D8%B9%D8%A9-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-%D8%B1%D9%82%D9%85.S5"
   }
 ]
